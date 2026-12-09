@@ -327,6 +327,17 @@ hiding the button alone still leaves the file reachable by its direct URL:
    authoring copy at `resume/Gabriel-Harlan-Resume.docx` — that folder isn't served.
 3. `git push`. The Word button and the public file are both gone; the PDF stays.
 
+### Private cover-letter editor
+
+`gabrielharlan.is-a.dev/letter-f10b59/` (`public/letter-f10b59/index.html`) is an **unlisted**
+cover-letter page in the résumé theme: noindex, linked from nowhere, left out of the sitemap.
+Click any text to edit it. Drafts autosave **only in that browser** (localStorage), so nothing
+you type is uploaded. Use *Backup*/*Restore* to move letters between devices.
+*Download PDF* opens the print dialog (Save as PDF, Letter, margins None, Background graphics on).
+To change the starter text that *+ New* gives you, edit `TEMPLATE` in the page's `<script>`.
+Unlisted is not the same as password-protected: anyone with the URL sees the blank template
+(never your saved drafts), and the path is visible in the GitHub repo.
+
 ---
 
 ## 7. External services (all keys are client-side & already set up)
